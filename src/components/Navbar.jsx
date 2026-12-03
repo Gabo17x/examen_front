@@ -12,7 +12,7 @@ function Navbar() {
   const navigate = useNavigate();
   const { pathname } = useLocation();
 
-  // Compara la ruta actual para resaltar el botón activo.
+  // Compara la ruta actual para resaltar el botón activo
   const estaActivo = (boton) =>
     boton.exacta ? pathname === boton.ruta : pathname.startsWith(boton.ruta);
 
