@@ -21,7 +21,7 @@ function FrutasFetch() {
   const favoritos = useCarritoStore((state) => state.favoritos);
 
   useEffect(() => {
-    // Cancela la petición si el componente deja de mostrarse.
+    // Cancela la petición si el componente deja de mostrarse...
     const controlador = new AbortController();
 
     const cargarFrutas = async () => {
@@ -33,7 +33,7 @@ function FrutasFetch() {
 
         const datos = await respuesta.json();
 
-        // 1) filter: solo frutas   2) map: a nuestro formato
+        // 1) filter: solo frutas   2) map: a nuestro formato -----
         setFrutas(datos.products.filter(esFruta).map(normalizarFruta));
         setError(null);
       } catch (err) {
