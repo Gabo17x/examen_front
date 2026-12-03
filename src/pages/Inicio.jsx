@@ -18,7 +18,7 @@ function Inicio() {
         <article className="tarjeta-inicio">
           <img src={bannerCatalogo} alt="Vista previa del catálogo" />
           <h3>Catálogo</h3>
-          <p>Frutas frescas y deliciosas para tu consumo diario.</p>
+          <p>Frutas frescas y deliciosas para tu consumo diario </p>
           <button type="button" className="btn btn--primario" onClick={() => navigate('/catalogo')}>
             Ver catálogo
           </button>
