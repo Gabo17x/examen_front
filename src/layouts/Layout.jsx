@@ -7,7 +7,7 @@ import Footer from '../components/Footer.jsx';
 function Layout() {
   return (
     <div className="app">
-      {/* Componentes comunes que se muestran en todas las páginas. */}
+      {/* Componentes comunes que se muestran en cada página. */}
       <Header />
       <Navbar />
 
