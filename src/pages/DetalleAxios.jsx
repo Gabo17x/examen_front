@@ -58,7 +58,7 @@ function DetalleAxios() {
   if (error) {
     return (
       <div className="estado estado--error">
-        <p>⚠️⚠️ {error}</p>
+        <p>⚠️ {error}</p>
         <button type="button" className="btn btn--secundario" onClick={() => navigate('/catalogo')}>
           ← Volver al catálogo
         </button>
