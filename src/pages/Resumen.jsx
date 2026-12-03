@@ -29,7 +29,7 @@ function Resumen() {
   useEffect(() => {
     if (!mensaje) return;
 
-    // Oculta el mensaje de confirmación después de cuatro segundos.
+    // Oculta el mensaje de confirmación después de cuatro segundos
     const temporizador = setTimeout(() => setMensaje(''), 4000);
     return () => clearTimeout(temporizador);
   }, [mensaje]);
@@ -41,7 +41,7 @@ function Resumen() {
 
   return (
     <div className="resumen">
-      <h2>Resumen de compra</h2>
+      <h2>Resumen de tus compras</h2>
 
       <label className="resumen__zona">
         Zona de domicilio en Cali
