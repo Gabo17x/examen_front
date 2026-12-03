@@ -28,7 +28,7 @@ function Header() {
         <img src={logo} alt="Logo de Tienda de Frutas" className="header__logo" />
         <div>
           <h1 className="header__titulo">FrutíValle</h1>
-          <p className="header__lema">Las mejores frutas de la región</p>
+          <p className="header__lema">Las mejores frutas de la región y al por mayor</p>
         </div>
       </div>
 
