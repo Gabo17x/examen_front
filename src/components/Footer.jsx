@@ -4,7 +4,7 @@ function Footer() {
 
   return (
     <footer className="footer">
-      <p>© {anio} Tienda de Frutas · Frutería y Tienda de abrrotes Cali de React con Vite · ADSO</p>
+      <p>© {anio} Tienda de Frutas · Frutería y Tienda de abarrotes Cali de React con Vite · ADSO</p>
       <p className="footer__apis">
         Datos de prueba:{' '}
         
