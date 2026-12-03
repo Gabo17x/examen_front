@@ -11,7 +11,7 @@ function Carrito() {
   const restarCantidad = useCarritoStore((state) => state.restarCantidad);
   const eliminarProducto = useCarritoStore((state) => state.eliminarProducto);
 
-  // Muestra el estado vacío mientras el carrito no tenga productos.
+  // Muestra el estado vacío mientras el carrito no tenga productos
   if (productos.length === 0) {
     return (
       <div className="estado estado--vacio">
