@@ -4,11 +4,11 @@ import { persist } from 'zustand/middleware';
 export const useCarritoStore = create(
   persist(
     (set) => ({
-      // ------- ESTADO ----
+      //  ESTADO 
       productos: [], // carrito
       favoritos: [], // frutas favoritas
 
-      // --------- CARRITO ----
+      //  CARRITO -
       agregarProducto: (producto) =>
         set((state) => {
           const existe = state.productos.find((p) => p.id === producto.id);
@@ -43,7 +43,7 @@ export const useCarritoStore = create(
 
       vaciarCarrito: () => set({ productos: [] }),
 
-      // ------ FAVORITOS ---
+      // FAVORITOS
       alternarFavorito: (producto) =>
         set((state) => {
           const esFavorito = state.favoritos.some((f) => f.id === producto.id);
