@@ -1,0 +1,7 @@
+// Cliente HTTP configurado para consultar la API DummyJSON.
+import axios from 'axios';
+
+export const apiDummy = axios.create({
+  baseURL: 'https://dummyjson.com',
+  timeout: 10000,
+});
