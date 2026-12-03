@@ -18,7 +18,7 @@ function Inicio() {
         <article className="tarjeta-inicio">
           <img src={bannerCatalogo} alt="Vista previa del catálogo" />
           <h3>Catálogo</h3>
-          <p>Frutas con fetch, detalle con Axios y favoritos con Zustand.</p>
+          <p>Frutas frescas y deliciosas para tu consumo diario.</p>
           <button type="button" className="btn btn--primario" onClick={() => navigate('/catalogo')}>
             Ver catálogo
           </button>
@@ -27,7 +27,7 @@ function Inicio() {
         <article className="tarjeta-inicio">
           <img src={bannerCompras} alt="Vista previa del carrito" />
           <h3>Mis compras</h3>
-          <p>Carrito global con Zustand: agregar, sumar, restar y eliminar.</p>
+          <p>Carrito global para gestionar tus productos.</p>
           <button type="button" className="btn btn--secundario" onClick={() => navigate('/compras')}>
             Ir al carrito
           </button>

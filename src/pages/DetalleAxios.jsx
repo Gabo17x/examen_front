@@ -20,7 +20,7 @@ function DetalleAxios() {
   const favoritos = useCarritoStore((state) => state.favoritos);
 
   useEffect(() => {
-    // Consulta el producto seleccionado y permite cancelar la petición.
+    // Consulta el producto seleccionado y permite cancelar la petición
     const controlador = new AbortController();
 
     const cargarDetalle = async () => {
@@ -58,7 +58,7 @@ function DetalleAxios() {
   if (error) {
     return (
       <div className="estado estado--error">
-        <p>⚠️ {error}</p>
+        <p>⚠️⚠️ {error}</p>
         <button type="button" className="btn btn--secundario" onClick={() => navigate('/catalogo')}>
           ← Volver al catálogo
         </button>
