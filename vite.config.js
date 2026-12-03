@@ -3,5 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
-})
+plugins: [react()],
+base: '/examen_front/', // https://github.com/Gabo17x/examen_front.git
+});
