@@ -4,7 +4,7 @@ function Footer() {
 
   return (
     <footer className="footer">
-      <p>© {anio} Tienda de Frutas · Frutería y Tienda de abarrotes FrutiValle · ADSO</p>
+      <p>© {anio} Frutería y Tienda de abarrotes FrutiValle · ADSO</p>
       <p className="footer__apis">
         Datos de prueba:{' '}
         
